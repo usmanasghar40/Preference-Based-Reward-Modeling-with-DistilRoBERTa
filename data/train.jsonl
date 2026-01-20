@@ -1,0 +1,480 @@
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise can make you healthier and feel better.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise can make you healthier and feel better.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise can make you healthier and feel better.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is a field of AI where models learn patterns from data.", "response_b": "Machine learning is about computers learning from examples.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a protocol for transferring web resources between clients and servers.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is a field of AI where models learn patterns from data.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is used for websites to send and receive information.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise can make you healthier and feel better.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise can make you healthier and feel better.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is used for websites to send and receive information.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise can make you healthier and feel better.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise can make you healthier and feel better.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is a field of AI where models learn patterns from data.", "response_b": "Machine learning is about computers learning from examples.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise can make you healthier and feel better.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is a field of AI where models learn patterns from data.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise can make you healthier and feel better.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise can make you healthier and feel better.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is used for websites to send and receive information.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a protocol for transferring web resources between clients and servers.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is a field of AI where models learn patterns from data.", "response_b": "Machine learning is about computers learning from examples.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise can make you healthier and feel better.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is used for websites to send and receive information.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise can make you healthier and feel better.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is a field of AI where models learn patterns from data.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is a protocol for transferring web resources between clients and servers.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise can make you healthier and feel better.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is a field of AI where models learn patterns from data.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is used for websites to send and receive information.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a way programs can work with each other.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is a protocol for transferring web resources between clients and servers.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is used for websites to send and receive information.", "response_b": "HTTP is a video format.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is a protocol for transferring web resources between clients and servers.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting means the model is very smart.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise is bad and should be avoided.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is the force that attracts objects with mass toward each other.", "response_b": "Gravity is something that makes things fall toward the ground.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a protocol for transferring web resources between clients and servers.", "response_b": "HTTP is used for websites to send and receive information.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database is just a website.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how animals breathe.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is a region where gravity is so strong that light cannot escape.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a way programs can work with each other.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is a type of light.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise can make you healthier and feel better.", "response_b": "Exercise improves cardiovascular health and mood.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is a field of AI where models learn patterns from data.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how animals breathe.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is just memorizing answers.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise can make you healthier and feel better.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "What is an API?", "response_a": "An API is an interface that lets software systems communicate.", "response_b": "An API is a random bug.", "label": 1}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting means the model is very smart.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database is just a website.", "response_b": "A database keeps information so it can be used later.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is a region where gravity is so strong that light cannot escape.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 1}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database keeps information so it can be used later.", "response_b": "A database stores and organizes data for efficient retrieval.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "To make code slower.", "response_b": "Unit tests help check parts of a program.", "label": 0}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "Give two benefits of exercise.", "response_a": "Exercise improves cardiovascular health and mood.", "response_b": "Exercise is bad and should be avoided.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is just empty space in the sky.", "response_b": "A black hole is an object in space with very strong gravity.", "label": 0}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "response_b": "Photosynthesis is how plants make energy using light.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is a type of light.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is a way programs can work with each other.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To verify code behavior and prevent regressions.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Explain what a black hole is.", "response_a": "A black hole is an object in space with very strong gravity.", "response_b": "A black hole is just empty space in the sky.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "Unit tests help check parts of a program.", "label": 1}
+{"prompt": "Explain HTTP in one sentence.", "response_a": "HTTP is a video format.", "response_b": "HTTP is a protocol for transferring web resources between clients and servers.", "label": 0}
+{"prompt": "Why do we use unit tests?", "response_a": "Unit tests help check parts of a program.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Why do we use unit tests?", "response_a": "To verify code behavior and prevent regressions.", "response_b": "To make code slower.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is just memorizing answers.", "response_b": "Machine learning is about computers learning from examples.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model memorizes training data and generalizes poorly.", "response_b": "Overfitting is when a model fits the data too closely.", "label": 1}
+{"prompt": "What is photosynthesis?", "response_a": "Photosynthesis is how plants make energy using light.", "response_b": "Photosynthesis is how plants use sunlight to make food and release oxygen.", "label": 0}
+{"prompt": "What is overfitting?", "response_a": "Overfitting is when a model fits the data too closely.", "response_b": "Overfitting is when a model memorizes training data and generalizes poorly.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Define machine learning.", "response_a": "Machine learning is about computers learning from examples.", "response_b": "Machine learning is a field of AI where models learn patterns from data.", "label": 0}
+{"prompt": "What is an API?", "response_a": "An API is a random bug.", "response_b": "An API is an interface that lets software systems communicate.", "label": 0}
+{"prompt": "Describe the purpose of a database.", "response_a": "A database stores and organizes data for efficient retrieval.", "response_b": "A database keeps information so it can be used later.", "label": 1}
+{"prompt": "Explain gravity simply.", "response_a": "Gravity is something that makes things fall toward the ground.", "response_b": "Gravity is the force that attracts objects with mass toward each other.", "label": 0}
