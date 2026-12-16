@@ -1,6 +1,6 @@
 # Preference-Based Reward Modeling with DistilRoBERTa
 
-It is an academic project: a compact, reproducible implementation of a reward model trained on pairwise preferences to score LLM responses. The model uses a DistilRoBERTa encoder with a scalar value head and learns to rank responses via preference losses.
+It is an academic project: a compact implementation of a reward model trained on pairwise preferences to score LLM responses. The model uses a DistilRoBERTa encoder with a scalar value head and learns to rank responses via preference losses.
 
 ## Project goals
 - Train a reward model that scores LLM responses given a prompt.
@@ -39,12 +39,11 @@ If you have a real preference dataset (e.g., human rankings or model comparisons
 - Preference accuracy: fraction of pairs where the model ranks the preferred response higher.
 - Random baseline: 0.50 for balanced pairs.
 
-## Results (synthetic dataset)
-On the current synthetic dataset:
-- Validation preference accuracy reached 1.00 in 3 epochs.
-- Random baseline is 0.50.
-
-These results indicate the model can cleanly separate the synthetic preference pairs. For real datasets, accuracy is expected to be lower and more informative.
+## About the included data
+The JSONL files are a toy set for checking that the pipeline runs end to end. They repeat a small
+number of prompts, and the validation pairs also appear in training, so accuracy on them does not
+measure anything. To evaluate the method, replace them with a human-preference dataset and split by
+prompt.
 
 ## Setup
 ```bash
@@ -83,11 +82,6 @@ python score.py --model_dir checkpoints/latest --prompt "..." --response "..."
 - `losses.py`: Bradley-Terry and hinge ranking losses.
 - `utils.py`: random seeding and directory helpers.
 - `data/`: sample synthetic train/val JSONL files.
-
-## Limitations
-- The included dataset is synthetic and intentionally easy.
-- Preference accuracy on synthetic data may overestimate real-world performance.
-- No calibration or uncertainty estimation is included.
 
 ## Future possibilities
 - Replace synthetic data with real human preference datasets.
